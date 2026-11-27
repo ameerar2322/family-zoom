@@ -251,7 +251,7 @@
     <div class="jgroups" id="jgroups"></div>
   </section>
   <section class="places" id="places-sec" hidden><h2>Where the family lives</h2><p class="help" style="text-align:center;margin:4px 0 0">Tap a state to see who lives there.</p><div class="chips" id="chips"></div><div class="placewho" id="placewho" hidden></div></section>
-  <p class="legend">This is a first draft from Cousin Kenneth&rsquo;s notes. <b>New names</b> show up for everyone within the hour.</p>
+  <p class="legend">This is a first draft from Cousin Kenneth&rsquo;s notes. <b>New names</b> show up for everyone once Cousin Ameer approves them.</p>
 
   <section class="ancestry" id="ancestry">
     <h2>Have an Ancestry.com tree?</h2>
@@ -452,7 +452,7 @@
     f.showprofile.checked = !!(k.bday || k.bio); f.showdecade.checked = false;
     f.from.value = k.name;
     var en = document.getElementById("editnote");
-    en.textContent = "Editing " + k.name + "\u2019s info. What\u2019s already on the tree is filled in below. Change only what you want and press send. Changes show for everyone within the hour.";
+    en.textContent = "Editing " + k.name + "\u2019s info. What\u2019s already on the tree is filled in below. Change only what you want and press send. Changes to your own info show for everyone within the hour.";
     en.hidden = false;
     document.getElementById("send").textContent = "Save my changes";
   }
@@ -514,7 +514,7 @@
       if (k.phone && !k.memory) d.appendChild(telLink(k.phone));
       if (k.bday && fmtBday(k.bday)) d.appendChild(el("span", "sp", "\uD83C\uDF82 " + fmtBday(k.bday)));
       if (k.memory) d.appendChild(el("span", "sp", "In loving memory"));
-      if (k.pending) { d.classList.add("new"); d.id = "pending-" + norm(k.name); d.appendChild(el("span", "sp sent", "Sent \u2714 Showing for everyone within the hour")); }
+      if (k.pending) { d.classList.add("new"); d.id = "pending-" + norm(k.name); d.appendChild(el("span", "sp sent", "Sent \u2714 Waiting for Cousin Ameer\u2019s OK")); }
       var lab = k.name + " (" + parentLabel + "'s child)"; if (!k.pending) LABEL[norm(k.name)] = lab;
       d.setAttribute("role", "button"); d.tabIndex = 0; d.title = "See " + k.name + "\u2019s profile";
       (function (kk, lb) { d.addEventListener("click", function () { openProfile(kk, lb); }); d.addEventListener("keydown", function (e) { if (e.key === "Enter") openProfile(kk, lb); }); })(k, lab);
@@ -807,7 +807,7 @@
         writePending(pl);
         try { sessionStorage.setItem("fz-just", full); } catch (e) {}
         form.reset(); send.disabled = false; send.textContent = "Add another person";
-        say("Thank you! " + full + " is on your tree now, marked \u201cSent.\u201d Everyone else will see it within the hour.", "ok");
+        say("Thank you! " + full + " is on your tree now, marked \u201cSent.\u201d Everyone else will see it once Cousin Ameer approves it.", "ok");
         if (showPhoto) {
           msg.appendChild(document.createTextNode(" Last step: tap below, attach the photo, and send."));
           var pa = el("a", "btn btn-gold", "Email the photo"); pa.style.display = "inline-block"; pa.style.marginTop = "10px";
