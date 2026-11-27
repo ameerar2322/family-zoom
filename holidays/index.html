@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Holiday Greetings · Radcliffe, 3 Sisters &amp; Shelton</title>
+<meta property="og:title" content="Holiday Greetings · Radcliffe, 3 Sisters & Shelton">
+<meta property="og:description" content="Leave a holiday greeting and share your photos with the whole family.">
+<meta property="og:image" content="https://ameerar2322.github.io/family-zoom/preview.png">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=Poppins:wght@400;500;700&display=swap">
+<style>
+  :root {
+    color-scheme: dark;
+    --plum: #3a1422; --cream: #faf2e6; --card: #f6ecde; --ink: #3a1422; --ink-soft: #7a4a5c;
+    --gold: #deb260; --amber: #d9822b; --rose: #e87084; --muted: #d6bec4; --line: rgba(222,178,96,0.55);
+    --display: "Lora", Georgia, serif; --body: "Poppins", "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html { background: var(--plum); }
+  body { margin: 0; background: var(--plum); background-image: radial-gradient(120% 50% at 50% 0%, #7a3420 0%, #4a1a22 45%, var(--plum) 80%); color: var(--cream); font-family: var(--body); font-size: 16px; line-height: 1.6; padding: 28px 16px 56px; }
+  .wrap { max-width: 920px; margin: 0 auto; }
+  header { text-align: center; }
+  .eyebrow { margin: 0; color: var(--gold); font-size: 12px; font-weight: 500; letter-spacing: 0.32em; text-transform: uppercase; }
+  h1 { font-family: var(--display); font-weight: 700; font-size: clamp(32px, 7vw, 50px); line-height: 1.08; margin: 10px 0 0; text-wrap: balance; }
+  h2 { font-family: var(--display); font-weight: 700; font-size: 26px; margin: 0 0 6px; text-align: center; }
+  .leaf { font-size: 34px; line-height: 1; margin-bottom: 4px; }
+  .sub { margin: 10px auto 0; max-width: 34em; color: var(--muted); }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 18px; }
+  .btn { font: inherit; font-weight: 700; font-size: 15px; border-radius: 10px; padding: 11px 18px; cursor: pointer; text-decoration: none; border: 1.5px solid transparent; display: inline-block; }
+  .btn-gold { background: var(--gold); color: var(--ink); }
+  .btn-line { background: transparent; color: var(--cream); border-color: var(--line); }
+  .btn:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+  section { margin-top: 38px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 22px; }
+  .tabs button { font: inherit; font-size: 14px; font-weight: 500; color: var(--cream); background: rgba(0,0,0,0.18); border: 1.5px solid var(--line); border-radius: 999px; padding: 7px 14px; cursor: pointer; }
+  .tabs button[aria-selected="true"] { background: var(--gold); color: var(--ink); border-color: var(--gold); font-weight: 700; }
+  .tabs button b { margin-left: 6px; font-size: 12px; opacity: .8; }
+  .soon { text-align: center; color: var(--muted); font-size: 13px; margin: 12px 0 0; }
+  .soon span { white-space: nowrap; }
+  .hnote { text-align: center; color: var(--muted); font-size: 13px; margin: 2px 0 0; }
+  .wall { columns: 2 300px; column-gap: 14px; margin-top: 16px; }
+  .post { break-inside: avoid; margin: 0 0 14px; border: 1.5px solid var(--line); border-radius: 16px; padding: 16px 18px; background: rgba(0,0,0,0.18); }
+  .post.mine { border: 2px dashed var(--rose); }
+  .post .pics { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 6px; margin: 0 0 12px; }
+  .post .pics img { width: 100%; border-radius: 10px; display: block; cursor: zoom-in; }
+  .post .pics.one { grid-template-columns: 1fr; }
+  .post p.msg { margin: 0 0 10px; font-size: 15.5px; white-space: pre-line; }
+  .post .who { font-family: var(--display); font-weight: 700; font-size: 17px; color: var(--gold); }
+  .post .meta { color: var(--muted); font-size: 13px; }
+  .post .tag { display: inline-block; margin-top: 6px; font-size: 12px; color: var(--rose); }
+  .empty { text-align: center; color: var(--muted); }
+  .panel { color-scheme: light; background: var(--card); color: var(--ink); border-radius: 18px; padding: 24px 20px; }
+  .panel h2 { color: var(--ink); }
+  .panel .lede { text-align: center; color: var(--ink-soft); margin: 0 0 16px; }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .field { margin-top: 12px; }
+  .field label { display: block; font-weight: 600; font-size: 14px; margin-bottom: 4px; }
+  input[type=text], select, textarea { width: 100%; font: inherit; padding: 10px 12px; border-radius: 10px; border: 1.5px solid rgba(58,20,34,0.25); background: #fff; color: var(--ink); }
+  textarea { min-height: 120px; resize: vertical; }
+  .check { display: flex; gap: 10px; align-items: flex-start; margin-top: 14px; font-size: 14px; cursor: pointer; }
+  .check input { width: 20px; height: 20px; margin-top: 2px; accent-color: #7a2340; flex: none; }
+  .note { font-size: 13px; color: var(--ink-soft); margin: 6px 0 0 30px; }
+  .send { margin-top: 18px; width: 100%; font: inherit; font-weight: 700; font-size: 17px; padding: 14px; border-radius: 12px; border: 0; background: #7a2340; color: #fff; cursor: pointer; }
+  .send:disabled { opacity: .6; }
+  .status { margin: 12px 0 0; padding: 12px 14px; border-radius: 10px; font-weight: 500; }
+  .status.ok { background: #e3f3e6; color: #1d5a2c; }
+  .status.err { background: #fde7ea; color: #8a1c33; }
+  .status a { color: inherit; }
+  .status .btn { margin: 10px 8px 0 0; }
+  .status .btn-gold { background: #7a2340; color: #fff; }
+  dialog#big { border: 0; padding: 0; background: transparent; max-width: 96vw; max-height: 92vh; }
+  dialog#big::backdrop { background: rgba(10,3,6,0.85); }
+  dialog#big img { max-width: 96vw; max-height: 88vh; border-radius: 12px; display: block; }
+  footer { text-align: center; color: var(--muted); font-size: 14px; margin-top: 40px; }
+  footer a { color: var(--gold); }
+  @media (max-width: 560px) { .row2 { grid-template-columns: 1fr; } .wall { columns: 1; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="leaf" aria-hidden="true" id="hemoji">&#127810;</div>
+    <p class="eyebrow">Radcliffe · 3 Sisters · Shelton · Holiday Greetings</p>
+    <h1 id="htitle">Holiday Greetings</h1>
+    <p class="hnote" id="hdate"></p>
+    <p class="sub">Wherever you celebrate, leave a greeting for the family and share your photos from the day.</p>
+    <div class="actions">
+      <a class="btn btn-gold" href="#add">Leave a greeting</a>
+      <a class="btn btn-line" href="../tree/">See the family tree</a>
+    </div>
+    <div class="tabs" id="tabs" role="tablist" aria-label="Choose a holiday"></div>
+    <p class="soon" id="soon" hidden></p>
+  </header>
+
+  <section>
+    <h2 id="walltitle">Greetings from the family</h2>
+    <div class="wall" id="wall"></div>
+    <p class="empty" id="empty" hidden>No greetings yet. Be the first!</p>
+  </section>
+
+  <section id="add">
+    <div class="panel">
+      <h2>Leave a greeting</h2>
+      <p class="lede">Say hello, share what you&rsquo;re thankful for, or tell us where you spent the day. Your greeting shows up for everyone within the hour.</p>
+      <form id="gform" novalidate>
+        <div class="field"><label for="ghol">Holiday</label><select id="ghol"></select></div>
+        <div class="row2">
+          <div class="field"><label for="gname">Your name, as family knows you</label><input type="text" id="gname" placeholder="e.g. Cousin Lisa" required autocomplete="name"></div>
+          <div class="field"><label for="gline">Where you celebrated (optional)</label><input type="text" id="gline" placeholder="e.g. Philadelphia, with the Talleys"></div>
+        </div>
+        <div class="field"><label for="gmsg">Your greeting</label><textarea id="gmsg" maxlength="600" required placeholder="Happy holidays, family! This year we..."></textarea></div>
+        <label class="check"><input type="checkbox" id="gphoto"> <span><b>I have photos to share.</b> After you press send, you&rsquo;ll get a button to email them to Cousin Ameer, and they&rsquo;ll be added to your greeting.</span></label>
+        <div id="consentbox" hidden>
+          <label class="check"><input type="checkbox" id="gconsent"> <span>Everyone in my photos is okay with them being shared with the family, and I&rsquo;m the parent or guardian of any children in them.</span></label>
+          <p class="note">Anyone with this page&rsquo;s link can see photos posted here.</p>
+        </div>
+        <button class="send" type="submit" id="gsend">Post my greeting</button>
+        <div class="status" id="gstatus" hidden role="status"></div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>Questions? Email or call Cousin Ameer: <a href="mailto:ameerar@gmail.com">ameerar@gmail.com</a> or <a href="tel:+19178079107">(917) 807-9107</a>.</p>
+  </footer>
+</div>
+<dialog id="big"><img id="bigimg" alt=""></dialog>
+<script>
+(function () {
+  var ENDPOINT = "https://formsubmit.co/ajax/ameer@simplicityitinc.com";
+  var KEY = "fz-holiday-posts", DATA = null, cur = null;
+  var MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  function longDate(d) { var p = String(d).split("-"); return MONTHS[+p[1] - 1] + " " + (+p[2]) + ", " + p[0]; }
+  function dayNum(d) { var p = String(d).split("-"); return Date.UTC(+p[0], +p[1] - 1, +p[2]) / 864e5; }
+  function todayNum() { var n = new Date(); return Date.UTC(n.getFullYear(), n.getMonth(), n.getDate()) / 864e5; }
+  function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
+  function norm(x) { return String(x || "").toLowerCase().replace(/[^a-z]/g, ""); }
+  function readMine() { try { return JSON.parse(localStorage.getItem(KEY) || "[]"); } catch (e) { return []; } }
+  function writeMine(a) { try { localStorage.setItem(KEY, JSON.stringify(a)); } catch (e) {} }
+  var big = document.getElementById("big"), bigimg = document.getElementById("bigimg");
+  big.addEventListener("click", function () { big.close(); });
+  function fmtDate(d) { var p = String(d || "").split("-"); var M = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]; return p.length === 3 ? M[+p[1] - 1] + " " + (+p[2]) : ""; }
+  function card(p, mine) {
+    var c = el("article", "post" + (mine ? " mine" : ""));
+    if (p.photos && p.photos.length) {
+      var g = el("div", "pics" + (p.photos.length === 1 ? " one" : ""));
+      p.photos.forEach(function (src) {
+        var i = el("img"); i.src = src; i.alt = "Photo from " + p.name; i.loading = "lazy";
+        i.addEventListener("click", function () { bigimg.src = src; bigimg.alt = i.alt; if (big.showModal) big.showModal(); });
+        g.appendChild(i);
+      });
+      c.appendChild(g);
+    }
+    c.appendChild(el("p", "msg", p.message));
+    c.appendChild(el("div", "who", p.name));
+    var meta = [p.line, fmtDate(p.date)].filter(Boolean).join(" · ");
+    if (meta) c.appendChild(el("div", "meta", meta));
+    if (mine) c.appendChild(el("div", "tag", "Sent ✔ Showing for everyone within the hour"));
+    return c;
+  }
+  function render(posts) {
+    var wall = document.getElementById("wall"); wall.innerHTML = "";
+    var seen = {}; DATA.holidays.forEach(function (h) { (h.posts || []).forEach(function (p) { seen[h.id + "|" + norm(p.name) + "|" + norm(p.message).slice(0, 40)] = 1; }); });
+    var all = readMine().filter(function (m) { return !seen[m.hid + "|" + norm(m.name) + "|" + norm(m.message).slice(0, 40)] && Date.now() - m.t < 14 * 864e5; });
+    writeMine(all);
+    var mine = all.filter(function (m) { return m.hid === cur.id; });
+    mine.slice().reverse().forEach(function (m) { wall.appendChild(card(m, true)); });
+    posts.slice().reverse().forEach(function (p) { wall.appendChild(card(p, false)); });
+    document.getElementById("empty").hidden = !!(posts.length || mine.length);
+  }
+  function visible() {
+    var t = todayNum();
+    return DATA.holidays.filter(function (h) { return dayNum(h.date) - 21 <= t || (h.posts || []).length; })
+      .sort(function (a, b) { return dayNum(a.date) - dayNum(b.date); });
+  }
+  function select(id, push) {
+    var vis = visible(); cur = vis.filter(function (h) { return h.id === id; })[0] || vis[vis.length - 1];
+    document.getElementById("htitle").textContent = cur.title;
+    document.getElementById("hemoji").textContent = cur.emoji || "";
+    document.getElementById("hdate").textContent = longDate(cur.date) + (cur.note ? " (" + cur.note.toLowerCase() + ")" : "");
+    document.getElementById("walltitle").textContent = "Greetings for " + cur.title;
+    document.title = cur.title + " · Holiday Greetings";
+    document.querySelectorAll("#tabs button").forEach(function (b) { b.setAttribute("aria-selected", b.dataset.id === cur.id ? "true" : "false"); });
+    document.getElementById("ghol").value = cur.id;
+    if (push) history.replaceState(null, "", "#" + cur.id);
+    render(cur.posts || []);
+  }
+  function build(d) {
+    DATA = d; var vis = visible(), tabs = document.getElementById("tabs"), sel = document.getElementById("ghol"), t = todayNum();
+    vis.slice().reverse().forEach(function (h) {
+      var b = el("button", null, (h.emoji ? h.emoji + " " : "") + h.title); b.type = "button"; b.setAttribute("role", "tab"); b.dataset.id = h.id;
+      if ((h.posts || []).length) b.appendChild(el("b", null, String(h.posts.length)));
+      b.addEventListener("click", function () { select(h.id, true); });
+      tabs.appendChild(b);
+      var o = el("option", null, h.title); o.value = h.id; sel.appendChild(o);
+    });
+    var up = DATA.holidays.filter(function (h) { return dayNum(h.date) - 21 > t && !(h.posts || []).length; }).sort(function (a, b) { return dayNum(a.date) - dayNum(b.date); }).slice(0, 4);
+    if (up.length) { var s = document.getElementById("soon"); s.textContent = "Coming up: "; up.forEach(function (h, i) { s.appendChild(el("span", null, (h.emoji ? h.emoji + " " : "") + h.title.replace(/ \d{4}$/, "") + " (" + longDate(h.date).replace(/, \d{4}$/, "") + ")")); if (i < up.length - 1) s.appendChild(document.createTextNode(" \u00b7 ")); }); s.hidden = false; }
+    sel.addEventListener("change", function () { select(sel.value, true); });
+    select(location.hash.slice(1), false);
+  }
+  function load() { return fetch("../data/holidays.json?v=" + Date.now()).then(function (r) { return r.json(); }); }
+  load().then(build).catch(function () { document.getElementById("empty").hidden = false; });
+
+  var form = document.getElementById("gform"), st = document.getElementById("gstatus"), btn = document.getElementById("gsend");
+  var ph = document.getElementById("gphoto"), cb = document.getElementById("consentbox");
+  ph.addEventListener("change", function () { cb.hidden = !ph.checked; });
+  function say(cls, txt) { st.className = "status " + cls; st.textContent = txt; st.hidden = false; }
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var name = document.getElementById("gname").value.trim(), msg = document.getElementById("gmsg").value.trim(), line = document.getElementById("gline").value.trim();
+    var photo = ph.checked, consent = document.getElementById("gconsent").checked;
+    if (!name || !msg) { say("err", "Please add your name and a greeting."); return; }
+    if (photo && !consent) { say("err", "Please check the box confirming everyone in your photos is okay with sharing them."); return; }
+    var hol = cur || { id: "", title: "" };
+    var data = { _subject: "Holiday greeting (" + hol.title + "): " + name, "Holiday": hol.title, "Holiday id": hol.id, _cc: "ameerar@gmail.com", _template: "table", _captcha: "false",
+      "Name": name, "Where": line || "(not given)", "Greeting": msg, "Photos coming": photo ? "Yes, with permission from everyone in them" : "No" };
+    var lines = Object.keys(data).filter(function (k) { return k[0] !== "_"; }).map(function (k) { return k + ": " + data[k]; });
+    var mailto = "mailto:ameerar@gmail.com,ameer@simplicityitinc.com?subject=" + encodeURIComponent(data._subject) + "&body=" + encodeURIComponent(lines.join("\n"));
+    btn.disabled = true; btn.textContent = "Posting...";
+    fetch(ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(data) })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        if (String(j.success) !== "true") throw new Error("not sent");
+        var mine = readMine(); mine.push({ hid: hol.id, name: name, line: line, message: msg, photos: [], date: new Date().toISOString().slice(0, 10), t: Date.now() }); writeMine(mine);
+        form.reset(); cb.hidden = true;
+        render(cur.posts || []);
+        say("ok", "Thank you, " + name + "! Your greeting is on the page now, and everyone else will see it within the hour.");
+        if (photo) {
+          st.appendChild(document.createTextNode(" Last step: tap below, attach your photos, and send."));
+          st.appendChild(el("br"));
+          var a = el("a", "btn btn-gold", "Email my photos");
+          a.href = "mailto:ameerar@gmail.com,ameer@simplicityitinc.com?subject=" + encodeURIComponent("Holiday photo (" + hol.title + "): " + name) +
+            "&body=" + encodeURIComponent("Attach your " + hol.title + " photos to this email.\n\nYes, please add these photos to " + name + "'s " + hol.title + " greeting. Everyone in them is okay with sharing, and I'm the parent or guardian of any children in them.");
+          st.appendChild(a);
+        }
+        document.getElementById("wall").scrollIntoView({ behavior: "smooth", block: "start" });
+      })
+      .catch(function () {
+        st.className = "status err"; st.hidden = false; st.textContent = "That didn’t go through. ";
+        var a = el("a", null, "Send it by email instead"); a.href = mailto; st.appendChild(a);
+        st.appendChild(document.createTextNode(" and everything you typed will be filled in."));
+      })
+      .then(function () { btn.disabled = false; btn.textContent = "Post my greeting"; });
+  });
+})();
+</script>
+</body>
+</html>

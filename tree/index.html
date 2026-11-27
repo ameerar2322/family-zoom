@@ -209,6 +209,7 @@
   .prof-acts { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 16px; }
   .prof-acts button { font: inherit; font-weight: 700; font-size: 14px; border-radius: 10px; padding: 9px 14px; cursor: pointer; border: 1.5px solid #7a2340; background: #7a2340; color: #fff; }
   .prof-acts button.ghost { background: transparent; color: #7a2340; }
+  .editnote { background: #fbe6ea; color: #7a2340; border-radius: 10px; padding: 10px 14px; font-size: 14px; margin: 0 0 12px; }
   fieldset.prof { border: 1.5px solid rgba(58,20,34,0.18); border-radius: 12px; margin: 14px 0 6px; padding: 10px 14px 12px; }
   fieldset.prof legend { font-weight: 700; padding: 0 6px; }
   .showph { display: flex; gap: 10px; align-items: flex-start; margin: 4px 0 10px; font-size: 14px; cursor: pointer; }
@@ -226,6 +227,7 @@
     <div class="actions">
       <a class="btn btn-gold" href="#add">Add a family member</a>
       <a class="btn btn-line" href="../next/">Vote on our next get-together</a>
+      <a class="btn btn-line" href="../holidays/">Holiday greetings</a>
     </div>
   </header>
 
@@ -265,6 +267,7 @@
   <section class="panel" id="add">
     <h2>Add to the tree</h2>
     <p class="lede">Add yourself, your parents, your children, or anyone we missed, and where they live today. You can also send a correction.</p>
+    <p class="editnote" id="editnote" hidden></p>
     <form id="addform" novalidate>
       <div class="row2">
         <div class="field"><label for="who">Full first name (not a nickname)</label><input id="who" name="who" required autocomplete="given-name"></div>
@@ -437,8 +440,24 @@
     document.getElementById("add").scrollIntoView({ behavior: "smooth", block: "start" });
     setTimeout(function () { document.getElementById("last").focus(); }, 400);
   }
+  function editProfile(k, lab) {
+    var f = document.getElementById("addform"), parts = k.name.split(/\s+/);
+    fixName(k.name, lab);
+    f.who.value = parts[0]; f.last.value = parts.length > 1 ? parts[parts.length - 1] : ""; f.middle.value = parts.length > 2 ? parts.slice(1, -1).join(" ") : "";
+    f.nick.value = k.nick || ""; f.spouse.value = (k.spouse || "").replace(/ \(sent.*\)$/, "");
+    if (k.loc) { var lp = k.loc.split(","); f.place.value = lp.pop().trim(); f.city.value = lp.join(",").trim(); } else { f.city.value = ""; f.place.value = ""; }
+    if (k.phone) { f.pphone.value = k.phone; f.showphone.checked = true; }
+    if (k.bday) { f.bmonth.value = String(parseInt(k.bday.slice(0, 2), 10)); f.bdayd.value = String(parseInt(k.bday.slice(3, 5), 10)); }
+    if (k.bio) f.bio.value = k.bio;
+    f.showprofile.checked = !!(k.bday || k.bio); f.showdecade.checked = false;
+    f.from.value = k.name;
+    var en = document.getElementById("editnote");
+    en.textContent = "Editing " + k.name + "\u2019s info. What\u2019s already on the tree is filled in below. Change only what you want and press send. Changes show for everyone within the hour.";
+    en.hidden = false;
+    document.getElementById("send").textContent = "Save my changes";
+  }
   function addChildOf(name, label) {
-    var f = document.getElementById("addform");
+    var f = document.getElementById("addform"); document.getElementById("editnote").hidden = true; document.getElementById("send").textContent = "Add to the family tree";
     f.who.value = ""; f.last.value = ""; f.middle.value = ""; f.nick.value = ""; f.pphone.value = ""; f.pemail.value = ""; f.showphone.checked = false; f.spouse.value = ""; f.bmonth.value = ""; f.bdayd.value = ""; f.bio.value = ""; f.showprofile.checked = false; f.showphoto.checked = false; f.byear.value = ""; f.showdecade.checked = false;
     document.getElementById("rel").value = "child of";
     document.getElementById("of").value = label;
@@ -474,7 +493,7 @@
     if (!k.bio && !k.bday && !k.photo && !k.decade) box.appendChild(el("p", "empty2", "No profile yet. Is this you? Tap \u201cEdit my info\u201d to add a birthday, a few words about yourself, or a photo."));
     var acts = el("div", "prof-acts");
     function act(t, cls, fn) { var b = el("button", cls, t); b.type = "button"; b.addEventListener("click", function () { dlg.close(); if (fn) fn(); }); acts.appendChild(b); }
-    if (lab) { act("Edit my info", "", function () { showListView(); fixName(k.name, lab); }); act("+ Add a son or daughter", "ghost", function () { showListView(); addChildOf(k.name, lab); }); }
+    if (lab) { act("Edit my info", "", function () { showListView(); editProfile(k, lab); }); act("+ Add a son or daughter", "ghost", function () { showListView(); addChildOf(k.name, lab); }); }
     act("Close", "ghost");
     box.appendChild(acts);
     if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", "");

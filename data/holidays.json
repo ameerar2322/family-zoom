@@ -1,0 +1,19 @@
+{
+  "updated": "2026-11-27",
+  "holidays": [
+    { "id": "thanksgiving-2026", "title": "Thanksgiving 2026", "emoji": "🍂", "date": "2026-11-26", "posts": [
+      { "name": "Cousin Ameer", "line": "Radcliffe family, Harlem", "message": "Happy Thanksgiving from Cousin Kenneth, Cousin Lisa, Cousin Justin, Cousin Faheem, Cousin Jaheem, Cousin Tifah, Cousin Latif, Cousin Soleil and Cousin Ameer, with my wife Petia. We missed the rest of the family today, and we hope we can all get together again soon.", "photos": [], "date": "2026-11-26" }
+    ] },
+    { "id": "christmas-2026", "title": "Christmas 2026", "emoji": "🎄", "date": "2026-12-25", "posts": [] },
+    { "id": "kwanzaa-2026", "title": "Kwanzaa 2026", "emoji": "🕯️", "date": "2026-12-26", "posts": [] },
+    { "id": "new-year-2027", "title": "New Year 2027", "emoji": "🎆", "date": "2027-01-01", "posts": [] },
+    { "id": "eid-al-fitr-2027", "title": "Eid al-Fitr 2027", "emoji": "🌙", "date": "2027-03-10", "note": "Date depends on the moon sighting", "posts": [] },
+    { "id": "easter-2027", "title": "Easter 2027", "emoji": "🌷", "date": "2027-03-28", "posts": [] },
+    { "id": "mothers-day-2027", "title": "Mother's Day 2027", "emoji": "💐", "date": "2027-05-09", "posts": [] },
+    { "id": "eid-al-adha-2027", "title": "Eid al-Adha 2027", "emoji": "🌙", "date": "2027-05-16", "note": "Date depends on the moon sighting", "posts": [] },
+    { "id": "juneteenth-2027", "title": "Juneteenth 2027", "emoji": "✊🏾", "date": "2027-06-19", "posts": [] },
+    { "id": "fathers-day-2027", "title": "Father's Day 2027", "emoji": "👔", "date": "2027-06-20", "posts": [] },
+    { "id": "fourth-of-july-2027", "title": "Fourth of July 2027", "emoji": "🎇", "date": "2027-07-04", "posts": [] },
+    { "id": "thanksgiving-2027", "title": "Thanksgiving 2027", "emoji": "🍂", "date": "2027-11-25", "posts": [] }
+  ]
+}
