@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-12-24",
   "holidays": [
     {
       "id": "thanksgiving-2026",
@@ -23,7 +23,15 @@
       "title": "Christmas 2026",
       "emoji": "🎄",
       "date": "2026-12-25",
-      "posts": []
+      "posts": [
+        {
+          "name": "Cousin Ameer",
+          "line": "Radcliffe family, Harlem",
+          "message": "Happy holidays to the family group.",
+          "photos": [],
+          "date": "2026-12-24"
+        }
+      ]
     },
     {
       "id": "kwanzaa-2026",
