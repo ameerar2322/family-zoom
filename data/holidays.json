@@ -38,7 +38,15 @@
       "title": "Kwanzaa 2026",
       "emoji": "🕯️",
       "date": "2026-12-26",
-      "posts": []
+      "posts": [
+        {
+          "name": "Cousin Ameer",
+          "line": "Radcliffe family, Harlem",
+          "message": "Happy holidays to the family group.",
+          "photos": [],
+          "date": "2026-12-24"
+        }
+      ]
     },
     {
       "id": "new-year-2027",
